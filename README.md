@@ -1,0 +1,1 @@
+# mandzukuo_teksture_pack
